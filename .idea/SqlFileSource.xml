@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlFileSource">
+    <option name="sources">
+      <map>
+        <entry key="$PROJECT_DIR$/Modul 223-Manga Projekt/manga-backend/db/init/create_db.sql" value="851c7802-96c1-4ea6-961b-7c5c6e7ff431" />
+      </map>
+    </option>
+  </component>
+</project>

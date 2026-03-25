@@ -20,7 +20,6 @@ export const AuthProvider = ({ children }) => {
    * Login Funktion (aktuell noch Fake)
    * Wird in Block 4A durch echten API Call ersetzt!
    *
-   * @param {string} usernameOrEmail - Username ODER Email
    * @param {string} password - Passwort
    */
   const login = (usernameOrEmail, password) => {
@@ -89,5 +88,9 @@ export const AuthProvider = ({ children }) => {
   // ==========================================
   // PROVIDER
   // ==========================================
-  return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
+  return (
+    <AuthContext.Provider value={{ user, login }}>
+      {children}
+    </AuthContext.Provider>
+  );
 };

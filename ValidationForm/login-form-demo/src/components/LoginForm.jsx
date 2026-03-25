@@ -1,5 +1,4 @@
 import { useState } from "react";
-import Button from "./button";
 
 const LoginForm = ({ onLogin }) => {
   // ==========================================
@@ -30,11 +29,13 @@ const LoginForm = ({ onLogin }) => {
   const validateUsernameOrEmail = (value) => {
     if (!value.trim()) {
       setUsernameOrEmailError("Benutzername oder Email ist erforderlich");
+
       return false;
     }
 
     if (value.length < 3) {
       setUsernameOrEmailError("Mindestens 3 Zeichen erforderlich");
+      alert("Der Name ist zu kurz");
       return false;
     }
 
