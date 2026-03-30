@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Button from "../components/Button.jsx";
 
 const LoginForm = ({ onLogin }) => {
   // ==========================================
@@ -29,6 +30,7 @@ const LoginForm = ({ onLogin }) => {
   const validateUsernameOrEmail = (value) => {
     if (!value.trim()) {
       setUsernameOrEmailError("Benutzername oder Email ist erforderlich");
+      alert("Bitte eine valide E-Mail angeben");
 
       return false;
     }
@@ -49,10 +51,12 @@ const LoginForm = ({ onLogin }) => {
   const validatePassword = (value) => {
     if (!value) {
       setPasswordError("Passwort ist erforderlich");
+      alert("Bitte ein gültiges Password eingeben");
       return false;
     }
     if (value.length < 6) {
       setPasswordError("Passwort muss mindestens 6 Zeichen haben");
+      alert("Bitte ein gültiges Password eingeben");
       return false;
     }
     setPasswordError("");
@@ -135,6 +139,7 @@ const LoginForm = ({ onLogin }) => {
           placeholder="admin oder admin@quiz.com"
           className={getInputClassName(usernameOrEmailError, usernameOrEmail)}
           disabled={isLoading}
+          required
         />
         {usernameOrEmailError && (
           <span className="error-message">{usernameOrEmailError}</span>
@@ -154,6 +159,7 @@ const LoginForm = ({ onLogin }) => {
           placeholder="Mindestens 6 Zeichen"
           className={getInputClassName(passwordError, password)}
           disabled={isLoading}
+          required
         />
         {passwordError && (
           <span className="error-message">{passwordError}</span>

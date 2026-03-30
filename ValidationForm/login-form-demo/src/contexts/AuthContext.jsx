@@ -1,6 +1,4 @@
 import { createContext, useState } from "react";
-
-// Context erstellen
 export const AuthContext = createContext();
 
 // Provider Component
@@ -94,3 +92,7 @@ export const AuthProvider = ({ children }) => {
     </AuthContext.Provider>
   );
 };
+
+export default AuthContext;
+
+

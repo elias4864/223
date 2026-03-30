@@ -27,7 +27,7 @@ const Navigation = () => {
             fontSize: "14px",
           }}
         >
-          👤 {user.username} ({user.role})
+          👤 {user.username} ({user.role})({user.isAuthenticated})
         </span>
       )}
     </nav>

@@ -4,6 +4,7 @@
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Modul 223-Manga Projekt" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Modul 223-Manga Projekt/223_Projekt" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ValidationForm/login-form-demo" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Wiss_quiz/Backend/quiz-backend-clean" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/quiz-frontend-mu-clean" vcs="Git" />
   </component>

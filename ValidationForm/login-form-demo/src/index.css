@@ -106,6 +106,12 @@ button {
   transition: background 0.3s;
 }
 
+.submit-button {
+  font-family:"fantasy";
+ background-color: brown;
+}
+
+
 button:hover {
   background: #0056b3;
 }

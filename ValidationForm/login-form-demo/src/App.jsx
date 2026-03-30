@@ -6,7 +6,6 @@ function App() {
     <div>
       <h1>🔐 Auth Context Demo</h1>
       <p>Hier bauen wir unseren AuthContext!</p>
-      <p>hallo</p>
       <LoginForm />
     </div>
   );
